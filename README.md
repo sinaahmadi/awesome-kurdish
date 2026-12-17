@@ -143,6 +143,7 @@ Check out [a comprehensive list of Kurdish dictionaries](https://sinaahmadi.gith
 #### Machine translation
 - [Apertium](https://github.com/apertium) ([Sorani](https://github.com/apertium/apertium-ckb-eng) and [Kurmanji](https://github.com/apertium/apertium-kmr-eng))
 - [Kurdish MT](https://github.com/sinaahmadi/KurdishMT) (Sorani)
+- [Wergêr](https://github.com/cybergah/werger-translate) (Kurmanji and other languages; free, open-source offline/online translator app for Android and Windows, with document and image (OCR) translation)
 
 #### Named-entity recognition
 - [Autoregressive Entity Retrieval](https://github.com/facebookresearch/GENRE) (Kurmanji)
